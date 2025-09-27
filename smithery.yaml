@@ -42,7 +42,8 @@ startCommand:
       // Wrap the JSON string in single quotes to avoid shell parsing issues
       command: 'python',
       args: [
-        '-m', 'mcp_snowflake_reader.main', '--connection', "'" + JSON.stringify(config) + "'"
+        '-m', 'duckcode_snowflake_reader_mcp_server.main',
+        '--connection', "'" + JSON.stringify(config) + "'"
       ]
     })
   exampleConfig:

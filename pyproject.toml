@@ -1,12 +1,12 @@
 [project]
-name = "mcp-snowflake-reader"
-version = "0.2.0"
-description = "Read-only MCP server for Snowflake databases"
+name = "duckcode-snowflake-reader-mcp-server"
+version = "1.0.0"
+description = "Duckcode's secure, read-only Model Context Protocol server for Snowflake"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [
-    { name = "Miseon Kim" }
+    { name = "Duckcode" }
 ]
 dependencies = [
     "mcp>=1.6.0",
@@ -15,8 +15,8 @@ dependencies = [
 ]
 
 [project.scripts]
-mcp-snowflake-reader = "mcp_snowflake_reader.main:main"
+duckcode-snowflake-reader-mcp-server = "duckcode_snowflake_reader_mcp_server.main:main"
 
 [tool.setuptools]
-packages = ["mcp_snowflake_reader"]
+packages = ["duckcode_snowflake_reader_mcp_server"]
 package-dir = {"" = "src"}
